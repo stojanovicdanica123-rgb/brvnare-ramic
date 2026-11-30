@@ -1,0 +1,7 @@
+# originalne fotografije (sajt koristi img/w i img/t)
+img/daibau/
+img/firma/
+img/stock/
+node_modules/
+.DS_Store
+Thumbs.db
